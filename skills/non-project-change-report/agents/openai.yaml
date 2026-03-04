@@ -1,0 +1,3 @@
+interface:
+  display_name: "Non-Project Change Report"
+  short_description: "Detailed traceable reporting for out-of-repo changes"
